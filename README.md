@@ -1,4 +1,4 @@
-<a href="https://abdullahsido.framer.website/">
+<a href="https://abdullah-abosido.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img alt="Abdullah Abo-Sido, Flutter developer" src="assets/header-light.svg" width="100%">
@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://abdullahsido.framer.website/"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=framer&logoColor=13B9FD" alt="Portfolio"></a>
+  <a href="https://abdullah-abosido.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0b1020?style=for-the-badge&logo=astro&logoColor=13B9FD" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abdullahsido"><img src="https://img.shields.io/badge/LinkedIn-0b1020?style=for-the-badge&logo=linkedin&logoColor=13B9FD" alt="LinkedIn"></a>
   <a href="mailto:abdullah.abosido2002@gmail.com"><img src="https://img.shields.io/badge/Email-0b1020?style=for-the-badge&logo=gmail&logoColor=13B9FD" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=aboodsido&label=Profile%20views&color=02569B&style=for-the-badge" alt="Profile views">
@@ -42,7 +42,7 @@ class Abdullah extends Developer {
 ## Featured projects
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/agrieye-ai-dark.svg"><img alt="AgriEye AI (private project)" src="assets/projects/agrieye-ai-light.svg" width="98%"></picture>
+  <a href="https://abdullah-abosido.vercel.app/projects/agrieye-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/agrieye-ai-dark.svg"><img alt="AgriEye AI (private project)" src="assets/projects/agrieye-ai-light.svg" width="98%"></picture></a>
 </p>
 
 <p align="center">
